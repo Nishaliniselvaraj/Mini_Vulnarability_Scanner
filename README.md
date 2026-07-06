@@ -13,3 +13,9 @@ This script is engineered strictly for authorized local loopback audits.
 1. Execute the file using your command shell:
    ```bash
    python scanner.py
+
+## Usage
+
+```bash
+python3 main.py
+```
